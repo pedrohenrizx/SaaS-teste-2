@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FluxoAgil - Dashboard</title>
+    <link href="./styles.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold text-blue-600">FluxoAgil</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span id="user-greeting" class="text-sm text-gray-700">Carregando...</span>
+                    <button id="logout-btn" class="text-sm font-medium text-gray-500 hover:text-gray-700">Sair</button>
+                    <a href="/checkout.html" class="text-sm bg-green-500 hover:bg-green-600 text-white py-1 px-3 rounded">Assinatura</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <!-- Turnos Disponíveis -->
+            <div class="col-span-1 md:col-span-2 bg-white rounded-lg shadow p-6">
+                <h2 class="text-lg font-medium text-gray-900 mb-4 border-b pb-2">Turnos Disponíveis (Sua Especialidade)</h2>
+                <div id="available-shifts-container" class="space-y-4">
+                    <p class="text-gray-500 text-sm">Carregando turnos...</p>
+                    <!-- Preenchido via JS -->
+                </div>
+            </div>
+
+            <!-- Meus Turnos -->
+            <div class="bg-white rounded-lg shadow p-6">
+                <h2 class="text-lg font-medium text-gray-900 mb-4 border-b pb-2">Meus Próximos Turnos</h2>
+                <div id="my-shifts-container" class="space-y-4">
+                    <p class="text-gray-500 text-sm">Carregando seus turnos...</p>
+                    <!-- Preenchido via JS -->
+                </div>
+
+                <hr class="my-4">
+
+                <h3 class="text-sm font-medium text-gray-900 mb-2">Ações Rápidas</h3>
+                <button id="create-shift-btn" class="w-full bg-blue-500 hover:bg-blue-600 text-white py-2 rounded text-sm transition hidden">
+                    + Criar Novo Turno (Gestor)
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <!-- Primeiro carrega auth, depois o app principal -->
+    <script type="module" src="../src/auth.js"></script>
+    <script type="module" src="../src/app.js"></script>
+</body>
+</html>
