@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FluxoAgil - Assinatura Gestor</title>
+    <link href="./styles.css" rel="stylesheet">
+    <!-- Stripe.js -->
+    <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white p-8 rounded-lg shadow-md max-w-md w-full text-center">
+        <h1 class="text-2xl font-bold text-gray-800 mb-2">Assinatura Hospitalar</h1>
+        <p class="text-gray-600 mb-6 text-sm">Fature de acordo com os profissionais ativos (Per-seat pricing).</p>
+
+        <div class="border rounded-lg p-4 mb-6 bg-blue-50 border-blue-200">
+            <h3 class="font-semibold text-blue-800">Plano FluxoAgil Pro</h3>
+            <p class="text-blue-600 font-bold text-lg mt-2">R$ 50 <span class="text-xs font-normal">/ médico ativo / mês</span></p>
+        </div>
+
+        <button id="checkout-btn" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded transition duration-200 shadow-lg">
+            Assinar e Configurar Faturamento
+        </button>
+
+        <a href="/index.html" class="block mt-4 text-sm text-indigo-500 hover:underline">Voltar ao Dashboard</a>
+    </div>
+
+    <script type="module" src="../src/payments.js"></script>
+</body>
+</html>
